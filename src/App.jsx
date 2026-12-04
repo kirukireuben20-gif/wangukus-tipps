@@ -6,6 +6,7 @@ import NetflixFeaturedBanner from './components/NetflixFeaturedBanner';
 import NetflixYouTubeHighlights from './components/NetflixYouTubeHighlights';
 import LayerFeedingVideos from './components/LayerFeedingVideos';
 import BreedPage from './pages/BreedPage';
+import HousingPage from './pages/HousingPage';
 import DiseaseLibrary from './pages/DiseaseLibrary';
 import DiseaseDetailPage from './pages/DiseaseDetailPage';
 import BreedsGuide from './components/BreedsGuide';
@@ -142,6 +143,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<HomePage lang={lang} />} />
             <Route path="/breed/:breedId" element={<BreedPage currentLang={lang} />} />
+            <Route path="/housing" element={<HousingPage />} />
             <Route path="/diseases" element={<DiseaseLibrary currentLang={lang} />} />
             <Route path="/disease/:diseaseId" element={<DiseaseDetailPage currentLang={lang} />} />
           </Routes>

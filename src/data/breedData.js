@@ -45,9 +45,9 @@ export const BREED_DATA = {
       }
     ],
     feedingTable: [
-      { stage: 'Week 1 - 3', feed: 'Broiler Starter Crumbs', amount: 'Ad libitum (free choice)', note: 'Crumbles must be fine — chicks cannot eat pellets yet. High protein (22-24%).' },
-      { stage: 'Week 4 - 5', feed: 'Broiler Finisher Pellets', amount: 'Ad libitum (free choice)', note: 'Pellets for faster eating and less spillage. Protein 19-20%.' },
-      { stage: 'Week 6', feed: 'Broiler Finisher Pellets', amount: 'Ad libitum (free choice)', note: 'Withdraw feed 8 hours before slaughter for a cleaner carcass.' }
+      { stage: 'Week 1 - 3', feed: 'Broiler Starter Crumbs', amountPerChick: 25, note: 'Crumbles must be fine — chicks cannot eat pellets yet. High protein (22-24%).' },
+      { stage: 'Week 4 - 5', feed: 'Broiler Finisher Pellets', amountPerChick: 90, note: 'Pellets for faster eating and less spillage. Protein 19-20%.' },
+      { stage: 'Week 6', feed: 'Broiler Finisher Pellets', amountPerChick: 120, note: 'Withdraw feed 8 hours before slaughter for a cleaner carcass.' }
     ],
     vaccinationTable: [
       { age: 'Day 1', vaccine: "Marek's Disease", method: 'Injection at hatchery', note: 'Ask your hatchery to vaccinate before delivery — you cannot do this at home.' },
@@ -125,9 +125,9 @@ export const BREED_DATA = {
       }
     ],
     feedingTable: [
-      { stage: 'Week 1 - 8', feed: 'Chick Mash', amount: 'Ad libitum', note: 'High protein for strong bone and frame development. Never restrict.' },
-      { stage: 'Week 9 - 18', feed: 'Growers Mash', amount: 'Ad libitum', note: 'Controlled growth — prevents fat pullets and early laying problems.' },
-      { stage: 'Week 19+', feed: 'Layers Mash', amount: '120g per bird daily', note: 'High calcium (3.5-4%) for strong eggshells. Add oyster shell.' }
+      { stage: 'Week 1 - 8', feed: 'Chick Mash', amountPerChick: 40, note: 'High protein for strong bone and frame development. Never restrict.' },
+      { stage: 'Week 9 - 18', feed: 'Growers Mash', amountPerChick: 60, note: 'Controlled growth — prevents fat pullets and early laying problems.' },
+      { stage: 'Week 19+', feed: 'Layers Mash', amountPerChick: 120, note: 'High calcium (3.5-4%) for strong eggshells. Add oyster shell.' }
     ],
     vaccinationTable: [
       { age: 'Day 1', vaccine: "Marek's Disease", method: 'Injection at hatchery', note: 'Ask hatchery to vaccinate before pickup.' },
@@ -161,88 +161,6 @@ export const BREED_DATA = {
       'Provide 14-16 hours of light daily (natural + artificial) for consistent laying',
       'Collect eggs at least 3 times daily to prevent breakage and dirty eggs',
       'Add oyster shell to feed for strong eggshells and fewer cracks'
-    ]
-  },
-
-  kienyeji: {
-    id: 'kienyeji',
-    name: 'Kienyeji (Indigenous)',
-    tagline: 'The hardy backyard champion — disease tolerant and low maintenance.',
-    purpose: 'Dual Purpose (Meat & Eggs)',
-    purposeKey: 'dualPurpose',
-    accent: 'emerald',
-    maturity: '3 - 4.5 months',
-    targetWeight: '1.5kg - 2.5kg',
-    price: CONFIG.prices.chick.kienyeji,
-    img: '/images/breeds/kienyeji.jpg',
-    gallery: ['/images/breeds/kienyeji.jpg', '/images/breeds/kienyeji-2.jpg', '/images/breeds/kienyeji-3.jpg', '/images/breeds/kienyeji-5.jpg', '/images/breeds/kienyeji-6.jpg'],
-    youtubeId: 'AE1aNFeV_2s',
-    stages: 'Brooding (Wk 1-4) → Free Range/Scavenging (Wk 5-12) → Market/Layer (Wk 13+)',
-    whyKeep: 'If you want low-risk farming with minimal startup capital, Kienyeji is your best choice. These birds survive where commercial breeds fail, and customers pay a premium for indigenous chicken and eggs at local markets.',
-    housing: [
-      {
-        title: 'Deep Litter / Free-Range Coop',
-        image: 'https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg?auto=format&fit=crop&w=800&q=80',
-        description: 'Free-range friendly coop with outdoor run access. Birds roam by day and return at dusk.',
-        pros: ['Natural foraging behavior', 'Low feed cost (birds scavenge)', 'Disease tolerant breed', 'Easy for beginners to manage'],
-        cons: ['Slower growth than commercial breeds', 'Predator risk if outdoors', 'Less controlled breeding'],
-        specs: [
-          { label: 'Space per bird (indoor)', value: '2 sq ft' },
-          { label: 'Daily outdoor run', value: '10 sq ft per bird' },
-          { label: 'Fencing', value: 'Secure against dogs, hawks, and wild birds' },
-          { label: 'Perches', value: '6 inches per bird' }
-        ]
-      },
-      {
-        title: 'Semi-Intensive System',
-        image: 'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=800&q=80',
-        description: 'Part-time confinement with supplemental feeding and daytime ranging.',
-        pros: ['Balanced control and freedom', 'Better growth than pure free-range', 'Reduced predation', 'Supplemental feed control'],
-        cons: ['More labor than pure free-range', 'More labor than pure free-range', 'Need secure night housing'],
-        specs: [
-          { label: 'Space per bird', value: '1.5 sq ft indoor' },
-          { label: 'Daily run', value: '10 sq ft outdoor' },
-          { label: 'Feeding', value: 'Morning and evening supplement' },
-          { label: 'Housing', value: 'Night coop + day run' }
-        ]
-      }
-    ],
-    feedingTable: [
-      { stage: 'Week 1 - 4', feed: 'Kienyeji Starter', amount: 'Ad libitum + free range', note: 'Supplement with kitchen scraps and greens after Week 2.' },
-      { stage: 'Week 5 - 12', feed: 'Kienyeji Growers', amount: 'Ad libitum + free range', note: 'Birds should forage 4-6 hours daily to cut feed costs.' },
-      { stage: 'Week 13+', feed: 'Layers Mash or Finisher', amount: '100-120g daily', note: 'Layers mash for hens; finisher for meat birds.' }
-    ],
-    vaccinationTable: [
-      { age: 'Day 1', vaccine: "Marek's Disease", method: 'Injection at hatchery', note: 'If you buy from a hatchery. Local-market chicks may miss this.' },
-      { age: 'Day 7', vaccine: 'Newcastle Disease', method: 'Eye drop', note: 'Must not be missed — highest risk period.' },
-      { age: 'Day 14', vaccine: 'Gumboro (IBD)', method: 'Drinking water', note: 'Non-chlorinated water only.' },
-      { age: 'Day 21', vaccine: 'Newcastle Booster', method: 'Drinking water', note: 'Reinforces immunity.' },
-      { age: 'Week 6', vaccine: 'Fowl Pox', method: 'Wing web stab', note: 'Prevents dry pox scabs spread by mosquitoes.' }
-    ],
-    commonDiseases: [
-      { name: 'Newcastle Disease', symptom: 'Sneezing, neck twist, sudden death', prevention: 'Vaccinate Day 7 and Day 21. Avoid contact with wild or new birds.' },
-      { name: 'Fowl Pox', symptom: 'Scabs on comb and wattles', prevention: 'Vaccinate Week 6. Control mosquitoes around the coop.' },
-      { name: 'Coccidiosis', symptom: 'Bloody droppings, weakness', prevention: 'Dry housing. Move birds to fresh ground regularly.' },
-      { name: 'Worms / Internal Parasites', symptom: 'Weight loss, pale comb, diarrhea', prevention: 'Deworm every 3-4 months. Rotate grazing areas.' }
-    ],
-    pros: [
-      'Extremely hardy — survives harsh Kenyan conditions',
-      'Disease tolerant — fewer vet bills',
-      'Forages for much of its own food — lowest feed cost',
-      'Premium market price for indigenous meat and eggs',
-      'Easiest breed for beginners with limited capital'
-    ],
-    cons: [
-      'Slower growth than commercial breeds (3-4 months)',
-      'Lower egg production than commercial layers',
-      'Needs outdoor space to perform best',
-      'More variable size and weight between birds'
-    ],
-    proTips: [
-      'Let them free-range 4-6 hours daily — this cuts feed costs by up to 50%',
-      'Deworm every 3-4 months to keep birds healthy',
-      'Rotate grazing areas to break parasite life cycles',
-      'Sell eggs and birds at local markets — indigenous commands premium prices'
     ]
   },
 
@@ -290,9 +208,9 @@ export const BREED_DATA = {
       }
     ],
     feedingTable: [
-      { stage: 'Week 1 - 4', feed: 'Chick Mash', amount: 'Ad libitum', note: 'Fine crumbs for small chicks. High protein.' },
-      { stage: 'Week 5 - 10', feed: 'Growers Mash', amount: 'Ad libitum', note: 'Transition to pellets at Week 8.' },
-      { stage: 'Week 11+', feed: 'Layers Mash', amount: '130g daily', note: 'For hens; finisher for meat birds.' }
+      { stage: 'Week 1 - 4', feed: 'Chick Mash', amountPerChick: 40, note: 'Fine crumbs for small chicks. High protein.' },
+      { stage: 'Week 5 - 10', feed: 'Growers Mash', amountPerChick: 70, note: 'Transition to pellets at Week 8.' },
+      { stage: 'Week 11+', feed: 'Layers Mash', amountPerChick: 110, note: 'For hens; finisher for meat birds.' }
     ],
     vaccinationTable: [
       { age: 'Day 7', vaccine: 'Newcastle Disease', method: 'Eye drop', note: 'Critical early protection.' },
@@ -371,8 +289,8 @@ export const BREED_DATA = {
       }
     ],
     feedingTable: [
-      { stage: 'Week 1 - 3', feed: 'Starter Crumbs', amount: 'Ad libitum', note: 'High protein for rapid early growth.' },
-      { stage: 'Week 4 - 12', feed: 'Growers Mash', amount: 'Ad libitum', note: 'Transition to pellets at Week 8.' }
+      { stage: 'Week 1 - 3', feed: 'Starter Crumbs', amountPerChick: 30, note: 'High protein for rapid early growth.' },
+      { stage: 'Week 4 - 12', feed: 'Growers Mash', amountPerChick: 60, note: 'Transition to pellets at Week 8.' }
     ],
     vaccinationTable: [
       { age: 'Day 7', vaccine: 'Newcastle Disease', method: 'Eye drop', note: 'Must not be missed.' },

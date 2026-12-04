@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { TRANSLATIONS } from '../data/translations';
 import { BREED_DATA } from '../data/breedData';
+import { CONFIG } from '../data/config';
 
 export default function BreedPage({ currentLang = 'EN' }) {
   const t = TRANSLATIONS[currentLang];
@@ -15,7 +16,7 @@ export default function BreedPage({ currentLang = 'EN' }) {
         ? { badge: 'bg-amber-100 text-amber-800 border-amber-200', solid: 'bg-amber-600', ring: 'ring-amber-200' }
         : { badge: 'bg-emerald-100 text-emerald-800 border-emerald-200', solid: 'bg-emerald-600', ring: 'ring-emerald-200' };
   const [activePhoto, setActivePhoto] = useState(0);
-  const [activeTab, setActiveTab] = useState('overview');
+  const [chickCount, setChickCount] = useState(1);
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 font-sans pb-20">
@@ -36,11 +37,11 @@ export default function BreedPage({ currentLang = 'EN' }) {
 
       {/* Hero Section */}
       <section className="relative w-full h-[400px] md:h-[480px] overflow-hidden">
-        <div className="absolute inset-0 w-full h-full">
+        <div className="absolute inset-0 w-full h-full bg-slate-100">
           <img
             src={breed.gallery[activePhoto]}
             alt={breed.name}
-            className="w-full h-full object-cover transition-all duration-700"
+            className="w-full h-full object-contain transition-all duration-700"
             loading="lazy"
             onError={(e) => {
               e.target.src = 'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=800&q=80';
@@ -127,8 +128,19 @@ export default function BreedPage({ currentLang = 'EN' }) {
                 <h2 className="text-2xl font-black mb-4 flex items-center gap-2">
                   🌽 Feeding Guide
                 </h2>
-                <p className="text-slate-300 text-sm">
-                  What to feed at every growth stage, how much, and key notes.
+                <div className="flex items-center gap-3 mt-4">
+                  <label className="text-slate-300 text-sm font-medium">Number of Chicks:</label>
+                  <input
+                    type="number"
+                    value={chickCount}
+                    onChange={(e) => setChickCount(Math.max(1, parseInt(e.target.value) || 1))}
+                    min="1"
+                    className="bg-slate-800 text-white border border-slate-600 rounded-lg px-3 py-2 w-24 focus:outline-none focus:border-emerald-500"
+                  />
+                  <span className="text-slate-400 text-xs">× per chick amount = total feed/day</span>
+                </div>
+                <p className="text-slate-300 text-sm mt-2">
+                  Enter your flock size to see exact feed needs.
                 </p>
               </div>
               <div className="p-6 overflow-x-auto">
@@ -137,19 +149,27 @@ export default function BreedPage({ currentLang = 'EN' }) {
                     <tr className="border-b border-slate-200">
                       <th className="pb-3 text-xs font-bold text-slate-500 uppercase tracking-wider">Stage</th>
                       <th className="pb-3 text-xs font-bold text-slate-500 uppercase tracking-wider">Feed Type</th>
-                      <th className="pb-3 text-xs font-bold text-slate-500 uppercase tracking-wider">Amount</th>
+                      <th className="pb-3 text-xs font-bold text-slate-500 uppercase tracking-wider">Amount per Chick</th>
+                      <th className="pb-3 text-xs font-bold text-slate-500 uppercase tracking-wider">Total (g/day)</th>
                       <th className="pb-3 text-xs font-bold text-slate-500 uppercase tracking-wider">Key Notes</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100">
-                    {breed.feedingTable.map((row, i) => (
-                      <tr key={i} className="hover:bg-slate-50 transition-colors">
-                        <td className="p-4 text-sm font-medium text-slate-900">{row.stage}</td>
-                        <td className="p-4 text-sm text-slate-700">{row.feed}</td>
-                        <td className="p-4 text-sm text-slate-700 font-mono">{row.amount}</td>
-                        <td className="p-4 text-sm text-slate-600">{row.note}</td>
-                      </tr>
-                    ))}
+                    {breed.feedingTable.map((row, i) => {
+                      const perChick = row.amountPerChick ?? 0;
+                      const total = perChick * chickCount;
+                      return (
+                        <tr key={i} className="hover:bg-slate-50 transition-colors">
+                          <td className="p-4 text-sm font-medium text-slate-900">{row.stage}</td>
+                          <td className="p-4 text-sm text-slate-700">{row.feed}</td>
+                          <td className="p-4 text-sm text-slate-700 font-mono">{perChick}g</td>
+                          <td className="p-4 text-sm text-slate-700 font-bold">
+                            {total.toLocaleString()} g
+                          </td>
+                          <td className="p-4 text-sm text-slate-600">{row.note}</td>
+                        </tr>
+                      );
+                    })}
                   </tbody>
                 </table>
               </div>
@@ -232,11 +252,11 @@ export default function BreedPage({ currentLang = 'EN' }) {
               <div className="p-6">
                 {breed.housing.map((house, i) => (
                   <div key={i} className="mb-6 last:mb-0">
-                    <div className="relative h-32 rounded-xl overflow-hidden mb-3 bg-slate-100">
+                    <div className="relative h-48 md:h-56 rounded-xl overflow-hidden mb-3 bg-slate-100">
                       <img
                         src={house.image}
                         alt={house.title}
-                        className="w-full h-full object-cover"
+                        className="w-full h-full object-contain"
                         loading="lazy"
                         onError={(e) => {
                           e.target.src = 'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=800&q=80';

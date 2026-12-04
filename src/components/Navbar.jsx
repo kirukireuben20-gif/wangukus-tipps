@@ -5,12 +5,12 @@ import { TRANSLATIONS } from '../data/translations';
 const QUICK_LINKS = [
   { label: 'Broilers', href: '/breed/broiler', icon: '🍗' },
   { label: 'Layers', href: '/breed/layer', icon: '🥚' },
-  { label: 'Kienyeji', href: '/breed/kienyeji', icon: '🐔' },
   { label: 'Kenbro', href: '/breed/kenbro', icon: '🌾' },
   { label: 'Sasso', href: '/breed/sasso', icon: '🔥' },
   { label: 'Brooding Tips', href: '/#daily', icon: '🌡️' },
   { label: 'Diseases', href: '/diseases', icon: '🚨' },
-  { label: 'Calculator', href: '/#calculator', icon: '💰' }
+  { label: 'Calculator', href: '/#calculator', icon: '💰' },
+  { label: 'Housing', href: '/housing', icon: '🏠' }
 ];
 
 export default function Navbar({ currentLang, setLanguage }) {
@@ -26,7 +26,6 @@ export default function Navbar({ currentLang, setLanguage }) {
 
     if (term.includes('broiler')) navigate('/breed/broiler');
     else if (term.includes('layer') || term.includes('egg')) navigate('/breed/layer');
-    else if (term.includes('kienyeji') || term.includes('indigenous')) navigate('/breed/kienyeji');
     else if (term.includes('kenbro')) navigate('/breed/kenbro');
     else if (term.includes('sasso')) navigate('/breed/sasso');
     else if (term.includes('brood') || term.includes('heat') || term.includes('chick')) {
