@@ -50,21 +50,21 @@ export default function NetflixYouTubeHighlights() {
             </p>
           </div>
 
-          {/* Visible Navigation Buttons */}
-          <div className="flex gap-2">
+          {/* Navigation Buttons */}
+          <div className="flex gap-3 flex-shrink-0 mt-2 md:mt-0">
             <button
               onClick={() => scroll(-1)}
-              className="p-4 bg-emerald-600 hover:bg-emerald-500 text-white rounded-full transition-all shadow-lg shadow-emerald-500/20"
-              aria-label="Previous"
+              className="p-4 bg-white/10 hover:bg-white/20 text-white rounded-full transition-all shadow-lg backdrop-blur-sm border border-white/10"
+              aria-label="Previous videos"
             >
-              <ChevronLeft size={24} />
+              <span className="text-xl font-bold">‹</span>
             </button>
             <button
               onClick={() => scroll(1)}
-              className="p-4 bg-emerald-600 hover:bg-emerald-500 text-white rounded-full transition-all shadow-lg shadow-emerald-500/20"
-              aria-label="Next"
+              className="p-4 bg-white/10 hover:bg-white/20 text-white rounded-full transition-all shadow-lg backdrop-blur-sm border border-white/10"
+              aria-label="Next videos"
             >
-              <ChevronRight size={24} />
+              <span className="text-xl font-bold">›</span>
             </button>
           </div>
         </div>

@@ -5,7 +5,7 @@ import NetflixIntroSplash from './components/NetflixIntroSplash';
 import NetflixFeaturedBanner from './components/NetflixFeaturedBanner';
 import NetflixYouTubeHighlights from './components/NetflixYouTubeHighlights';
 import LayerFeedingVideos from './components/LayerFeedingVideos';
-import BreedDetailPage from './pages/BreedDetailPage';
+import BreedPage from './pages/BreedPage';
 import DiseaseLibrary from './pages/DiseaseLibrary';
 import DiseaseDetailPage from './pages/DiseaseDetailPage';
 import BreedsGuide from './components/BreedsGuide';
@@ -13,19 +13,16 @@ import CustomCursor from './components/CustomCursor';
 import Navbar from './components/Navbar';
 import HealthSection from './components/HealthSection';
 import BudgetCalc from './components/BudgetCalc';
-import SuccessStories from './components/SuccessStories';
 import DailyChecklist from './components/DailyChecklist';
 import GrowthTracker from './components/GrowthTracker';
 import DiagnosticQuiz from './components/DiagnosticQuiz';
 import AgrovetDirectory from './components/AgrovetDirectory';
-import CommunityFeed from './components/CommunityFeed';
 import FeedFormulator from './components/FeedFormulator';
 import MarketTicker from './components/MarketTicker';
 import FarmLogger from './components/FarmLogger';
 import ChickenMascot from './components/ChickenMascot';
 
 import { TRANSLATIONS } from './data/translations';
-import { CONFIG } from './data/config';
 
 function HomePage({ lang }) {
   const t = TRANSLATIONS[lang];
@@ -39,13 +36,10 @@ function HomePage({ lang }) {
     } else if (item.id === 'health' || item.id === 'vax' || item.id === 'growth' || item.id === 'emergency') {
       navigate('/diseases');
     } else if (item.id === 'agrovet') {
-      // Scroll to agrovet section
       document.getElementById('agrovet')?.scrollIntoView({ behavior: 'smooth' });
     } else if (item.id === 'formulator') {
-      // Scroll to feed formulator
       document.getElementById('formulator')?.scrollIntoView({ behavior: 'smooth' });
     } else {
-      // Default to breeds section
       navigate('/#breeds');
     }
   }, [navigate]);
@@ -107,8 +101,6 @@ function HomePage({ lang }) {
         <AgrovetDirectory currentLang={lang} />
       </section>
 
-      <CommunityFeed currentLang={lang} />
-
       <section id="calculator" className="px-6 pb-20 max-w-6xl mx-auto">
         <BudgetCalc currentLang={lang} />
       </section>
@@ -121,12 +113,10 @@ export default function App() {
   const [showIntro, setShowIntro] = useState(true);
   const [showMascot, setShowMascot] = useState(true);
 
-  // Hide mascot on mobile
   const handleResize = () => {
     setShowMascot(window.innerWidth >= 768);
   };
 
-  // Initialize
   React.useEffect(() => {
     handleResize();
     window.addEventListener('resize', handleResize);
@@ -151,13 +141,13 @@ export default function App() {
         <main className="flex-grow">
           <Routes>
             <Route path="/" element={<HomePage lang={lang} />} />
-            <Route path="/breed/:breedId" element={<BreedDetailPage currentLang={lang} />} />
+            <Route path="/breed/:breedId" element={<BreedPage currentLang={lang} />} />
             <Route path="/diseases" element={<DiseaseLibrary currentLang={lang} />} />
             <Route path="/disease/:diseaseId" element={<DiseaseDetailPage currentLang={lang} />} />
           </Routes>
         </main>
 
-        {/* Floating Chicken Mascot (desktop only) */}
+        {/* Floating Chicken Mascot */}
         {showMascot && !showIntro && (
           <ChickenMascot
             position="bottom-right"

@@ -94,10 +94,10 @@ export default function NetflixFeaturedBanner({ currentLang = 'EN' }) {
                 onClick={() => setIsPlayingModal(true)}
               >
                 <img
-                  src={`https://img.youtube.com/vi/${activeVideo.id}/maxresdefault.jpg`}
+                  src={`https://img.youtube.com/vi/${activeVideo.id}/hqdefault.jpg`}
                   alt="Feature"
                   className="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-1000"
-                  onError={(e) => { e.target.src = `https://img.youtube.com/vi/${activeVideo.id}/hqdefault.jpg`; }}
+                  onError={(e) => { e.target.src = `https://img.youtube.com/vi/${activeVideo.id}/mqdefault.jpg`; }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-l from-transparent via-transparent to-black/20" />
                 <div className="absolute inset-0 flex items-center justify-center">
