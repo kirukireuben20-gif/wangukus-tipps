@@ -14,8 +14,8 @@ export const HOUSING_CATEGORIES = [
     ],
     pros: [
       'Maximum space efficiency — most birds per square meter',
-      'Easy bird inspection and feeding away from manure',
-      'Less feed wastage',
+      'Easy egg collection and monitoring',
+      'High stocking density = more birds in less space',
       'Simpler disease monitoring',
     ],
     cons: [
@@ -38,10 +38,10 @@ export const HOUSING_CATEGORIES = [
     description:
       'Birds live on a bed of dry wood shavings covering the floor. The simplest system for small to medium farms, with natural movement and scratching behavior.',
     bestFor: 'Small to medium backyard farms',
-    image: 'https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg?auto=format&fit=crop&w=800&q=80',
+    image: '/images/housing/deep-litter/deep-litter-1.png',
     images: [
-      'https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg?auto=format&fit=crop&w=800&q=80',
-      'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=800&q=80',
+      '/images/housing/deep-litter/deep-litter-1.png',
+      '/images/housing/deep-litter/deep-litter-2.png',
     ],
     pros: [
       'Lower startup cost',
@@ -55,10 +55,10 @@ export const HOUSING_CATEGORIES = [
       'Higher disease risk if litter stays wet',
     ],
     specs: [
-      { label: 'Space per bird', value: '1.5 - 2 sq ft' },
-      { label: 'Bedding depth', value: '3-4 inches of wood shavings' },
-      { label: 'Roof height', value: '8-10 ft' },
-      { label: 'Ventilation', value: 'Open sides with adjustable curtains' },
+      { label: 'Space per bird (indoor)', value: '2 sq ft' },
+      { label: 'Daily outdoor run', value: '10 sq ft per bird' },
+      { label: 'Fencing', value: 'Secure against dogs, hawks, and wild birds' },
+      { label: 'Perches', value: '6 inches per bird' },
     ],
   },
   {
@@ -68,9 +68,14 @@ export const HOUSING_CATEGORIES = [
     description:
       'Purpose-built poultry house with controlled ventilation, lighting, and temperature. Includes separate zones for feeding, drinking, nesting, and egg collection.',
     bestFor: 'Semi-intensive to commercial farms',
-    image: 'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=800&q=80',
+    image: '/images/housing/modern-house/modern-house-1.png',
     images: [
-      'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=800&q=80',
+      '/images/housing/modern-house/modern-house-1.png',
+      '/images/housing/modern-house/modern-house-2.png',
+      '/images/housing/modern-house/modern-house-3.png',
+      '/images/housing/modern-house/modern-house-3.webp',
+      '/images/housing/modern-house/modern-house-3.webp',
+      '/images/housing/modern-house/modern-house-3.webp',
     ],
     pros: [
       'Climate controlled for consistent production',
@@ -98,10 +103,14 @@ export const HOUSING_CATEGORIES = [
     description:
       'Daytime outdoor ranging with night coop confinement. Birds forage for part of their feed and are protected at night. Ideal for Kienyeji, Kenbro, and Sasso breeds.',
     bestFor: 'Backyard and free-range farmers',
-    image: 'https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg?auto=format&fit=crop&w=800&q=80',
+    image: '/images/housing/free-range/free-range-1.png',
     images: [
-      'https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg?auto=format&fit=crop&w=800&q=80',
-      'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=800&q=80',
+      '/images/housing/free-range/free-range-1.png',
+      '/images/housing/free-range/free-range-2.png',
+      '/images/housing/free-range/free-range-2.webp',
+      '/images/housing/free-range/free-range-3.png',
+      '/images/housing/free-range/free-range-3.webp',
+      '/images/housing/free-range/free-range-3.webp',
     ],
     pros: [
       'Foraging reduces feed costs by up to 50%',
@@ -117,13 +126,19 @@ export const HOUSING_CATEGORIES = [
     ],
     specs: [
       { label: 'Space per bird (indoor)', value: '1.5 sq ft' },
-      { label: 'Daily outdoor run', value: '8-10 sq ft per bird' },
-      { label: 'Fencing', value: 'Secure against dogs, hawks, wild birds' },
-      { label: 'Perches', value: '6 inches per bird' },
+      { label: 'Daily run', value: '8-10 sq ft outdoor' },
+      { label: 'Feeding', value: 'Morning and evening supplement' },
+      { label: 'Housing', value: 'Night coop + day run' },
     ],
   },
 ];
 
 export const HOUSING_LIST = HOUSING_CATEGORIES;
+
+export const HOUSING_COMPARISON_VIDEO = {
+  id: 'mHoAB-4pvXk',
+  title: 'Free-Range vs Caged vs Deep-Litter',
+  desc: 'Side-by-side comparison of free-range, caged, and deep-litter systems — which housing system is best for your Kenyan farm?',
+};
 
 export default HOUSING_CATEGORIES;

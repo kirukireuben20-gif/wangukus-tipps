@@ -1,5 +1,5 @@
 import React from 'react';
-import { HOUSING_LIST } from '../data/housingData';
+import { HOUSING_LIST, HOUSING_COMPARISON_VIDEO } from '../data/housingData';
 
 const HousingPage = () => {
   const categories = HOUSING_LIST;
@@ -81,6 +81,25 @@ const HousingPage = () => {
                 </div>
               </div>
             </div>
+          </div>
+
+          {/* Side-by-side comparison video section */}
+          <div className="mt-12 p-6 bg-slate-50 rounded-xl border border-slate-200">
+            <h3 className="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+              🎬 Side-by-Side Comparison
+            </h3>
+            <div className="aspect-video aspect-video-wide rounded-xl shadow-xl border border-white/10">
+              <iframe
+                className="w-full h-full"
+                src={`https://www.youtube.com/embed/${HOUSING_COMPARISON_VIDEO.id}?autoplay=0`}
+                title={HOUSING_COMPARISON_VIDEO.title}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+            <p className="text-slate-600 text-sm mt-4">
+              {HOUSING_COMPARISON_VIDEO.desc}
+            </p>
           </div>
         </div>
       ))}
