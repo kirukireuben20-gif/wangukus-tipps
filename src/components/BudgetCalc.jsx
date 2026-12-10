@@ -78,7 +78,7 @@ export default function BudgetCalc({ currentLang = 'EN' }) {
     };
   }, [breed, numBirds, chickPrice, mortalityRate, sellingPrice, feedPrice]);
 
-  const handleWhatsAppExport = () => {
+  const handleEmailExport = () => {
     const text = encodeURIComponent(
       `📊 *Wanguku's Tipps - Farm Budget Summary*\n\n` +
       `🐔 Breed: ${breed.charAt(0).toUpperCase() + breed.slice(1)}\n` +
@@ -100,7 +100,7 @@ export default function BudgetCalc({ currentLang = 'EN' }) {
       `• ROI: ${calculations.roi}%\n\n` +
       `Can you review this for me?`
     );
-    window.open(`https://wa.me/${CONFIG.whatsappNumber}?text=${text}`, '_blank');
+    window.open(`mailto:hello@wanguku.co.ke?subject=Farm Budget Summary&body=${text}`, '_blank');
   };
 
   const handleReset = () => {
@@ -326,10 +326,10 @@ export default function BudgetCalc({ currentLang = 'EN' }) {
           {/* Action Buttons */}
           <div className="flex flex-col sm:flex-row gap-4">
             <button
-              onClick={handleWhatsAppExport}
+              onClick={handleEmailExport}
               className="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 px-6 rounded-2xl text-base flex items-center justify-center gap-2 transition-all shadow-lg hover:shadow-emerald-500/30"
             >
-              <span>💬</span> Share & Discuss on WhatsApp
+              <span>✉️</span> Share & Discuss by Email
             </button>
             <button
               onClick={() => window.print()}

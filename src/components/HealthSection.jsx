@@ -235,12 +235,12 @@ export default function HealthSection({ currentLang = 'EN' }) {
             <h4 className="text-xl font-black mb-2">🚨 Flock Emergency?</h4>
             <p className="text-red-100 mb-4 text-sm">Don't wait. Contact a vet immediately for high mortality or neurological signs.</p>
             <a
-              href="https://wa.me/254700000000?text=Jambo%20Wanguku,%20I%20have%20a%20flock%20emergency.%20Please%20help!"
+              href="mailto:hello@wanguku.co.ke?subject=Flock Emergency&body=Jambo Wanguku, I have a flock emergency. Please help!"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block bg-white text-red-600 font-bold px-6 py-3 rounded-xl hover:bg-red-50 transition-colors shadow"
             >
-              💬 Emergency WhatsApp Consult
+              ✉️ Emergency Email Consult
             </a>
           </div>
         </div>

@@ -236,12 +236,12 @@ export default function DiseaseDetailPage() {
           </div>
 
           <a
-            href={`https://wa.me/254700000000?text=Jambo%20Wanguku,%20my%20birds%20are%20showing%20signs%20of%20${encodeURIComponent(disease.name)}. %20Please%20help!`}
+            href={`mailto:hello@wanguku.co.ke?subject=Consult about ${encodeURIComponent(disease.name)}&body=Jambo Wanguku, my birds are showing signs of ${encodeURIComponent(disease.name)}. Please help!`}
             target="_blank"
             rel="noopener noreferrer"
             className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 rounded-2xl text-center block shadow-lg transition-all"
           >
-            💬 Consult Wanguku on WhatsApp regarding {disease.name}
+            ✉️ Consult Wanguku by Email regarding {disease.name}
           </a>
         </div>
       </div>

@@ -73,7 +73,7 @@ export default function FarmLogger({ currentLang = 'EN' }) {
       `• Total Feed: ${logs.reduce((s, l) => s + Number(l.feedBags || 0), 0)} bags\n\n` +
       `Generated via Wanguku's Tipps App`
     );
-    window.open(`https://wa.me/254700000000?text=${text}`, '_blank');
+    window.open(`mailto:hello@wanguku.co.ke?subject=Farm Report&body=${text}`, '_blank');
   };
 
   const handleExportCSV = () => {
@@ -130,7 +130,7 @@ export default function FarmLogger({ currentLang = 'EN' }) {
               onClick={handleExport}
               className="bg-amber-500 hover:bg-amber-400 text-white text-xs font-bold px-4 py-2 rounded-xl transition-colors shadow-lg"
             >
-              💬 WhatsApp Report
+              📊 Export Report
             </button>
           </div>
         </div>

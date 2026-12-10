@@ -190,7 +190,7 @@ export default function App() {
               <div>
                 <h4 className="font-bold text-white mb-3">Connect</h4>
                 <ul className="space-y-2 text-sm text-slate-400">
-                  <li><a href="https://wa.me/254700000000" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition-colors flex items-center gap-2">💬 WhatsApp Support</a></li>
+                  <li><a href="mailto:hello@wanguku.co.ke" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition-colors flex items-center gap-2">✉️ Email Us</a></li>
                   <li><a href="https://youtube.com/@wangukustipps" target="_blank" rel="noopener noreferrer" className="hover:text-red-400 transition-colors flex items-center gap-2">▶ YouTube Channel</a></li>
                   <li><a href="mailto:hello@wanguku.co.ke" className="hover:text-emerald-400 transition-colors flex items-center gap-2">✉️ Email Us</a></li>
                 </ul>

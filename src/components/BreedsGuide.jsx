@@ -65,7 +65,7 @@ export default function BreedsGuide({ currentLang = 'EN' }) {
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 loading="lazy"
                 onError={(e) => {
-                  e.target.src = 'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=600&q=80';
+                  e.target.src = '/images/housing/battery-cage/bat1.jpg';
                 }}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent" />

@@ -111,7 +111,7 @@ export default function BreedDetailPage({ currentLang }) {
             </div>
           </div>
 
-          <a href={`https://wa.me/${CONFIG.whatsappNumber}`} target="_blank" className="w-full bg-emerald-600 text-white font-black py-4 rounded-2xl text-center block shadow-2xl">💬 {t.orderWhatsApp}</a>
+          <a href={`mailto:hello@wanguku.co.ke?subject=Order ${breed.name}`} target="_blank" className="w-full bg-emerald-600 text-white font-black py-4 rounded-2xl text-center block shadow-2xl">💬 {t.orderWhatsApp}</a>
         </div>
       </div>
     </div>

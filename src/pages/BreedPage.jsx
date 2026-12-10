@@ -29,99 +29,78 @@ export default function BreedPage({ currentLang = 'EN' }) {
           >
             ← Back to All Breeds
           </Link>
-          <button className="text-slate-400 hover:text-slate-700 transition-colors">
-            <span>🐔</span>
-          </button>
         </div>
       </header>
 
-      {/* Hero Section */}
-      <section className="relative w-full h-[400px] md:h-[480px] overflow-hidden">
-        <div className="absolute inset-0 w-full h-full bg-slate-100">
-          <img
-            src={breed.gallery[activePhoto]}
-            alt={breed.name}
-            className="w-full h-full object-contain transition-all duration-700"
-            loading="lazy"
-            onError={(e) => {
-              e.target.src = 'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=800&q=80';
-            }}
-          />
-        </div>
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent flex items-end p-8 md:p-12">
-          <div>
+      {/* Main Hero & Info */}
+      <main className="max-w-7xl mx-auto px-4 py-12">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-12">
+          {/* Left: Text info */}
+          <div className="space-y-6">
             <span
               className={`inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider ${accentClasses.badge} border`}
             >
               🐔 {breed.purpose}
             </span>
-            <h1 className="text-3xl md:text-5xl font-black text-white mt-2 mb-2 leading-tight">
+            <h1 className="text-4xl md:text-6xl font-black text-slate-900 leading-tight">
               {breed.name}
             </h1>
-            <p className="text-lg text-slate-200 max-w-2xl">{breed.tagline}</p>
-            <div className="flex flex-wrap gap-3 mt-6">
-              <span className="bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full text-sm text-white border border-white/20">
+            <p className="text-xl text-slate-600">{breed.tagline}</p>
+            <div className="flex flex-wrap gap-3">
+              <span className="bg-white px-3 py-1.5 rounded-full text-sm text-slate-700 border border-slate-200 shadow-sm">
                 📏 {breed.maturity}
               </span>
-              <span className="bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full text-sm text-white border border-white/20">
+              <span className="bg-white px-3 py-1.5 rounded-full text-sm text-slate-700 border border-slate-200 shadow-sm">
                 ⚖️ {breed.targetWeight}
               </span>
-              <span className="bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full text-sm text-white border border-white/20">
+              <span className="bg-white px-3 py-1.5 rounded-full text-sm text-slate-700 border border-slate-200 shadow-sm">
                 KES {breed.price}/chick
               </span>
+            </div>
+
+            <section className="bg-white rounded-3xl shadow-sm border border-slate-200 p-6">
+              <div className="flex items-center gap-2 mb-3">
+                <span className="text-lg">💡</span>
+                <span className="font-bold text-slate-900 uppercase tracking-widest text-xs">
+                  Why Choose {breed.name}?
+                </span>
+              </div>
+              <p className="text-slate-700 leading-relaxed font-medium">
+                {breed.whyKeep}
+              </p>
+            </section>
+          </div>
+
+          {/* Right: Photo frame */}
+          <div className="space-y-4">
+            <div className="w-full aspect-[4/3] rounded-3xl overflow-hidden shadow-xl bg-slate-200">
+              <img
+                src={breed.gallery[activePhoto]}
+                alt={breed.name}
+                className="w-full h-full object-cover transition-all duration-700"
+                loading="lazy"
+              />
+            </div>
+            {/* Thumbnail selector */}
+            <div className="flex gap-2 overflow-x-auto pb-2">
+              {breed.gallery.map((photo, idx) => (
+                <button
+                  key={idx}
+                  onClick={() => setActivePhoto(idx)}
+                  className={`w-20 h-20 rounded-xl overflow-hidden border-2 transition-all flex-shrink-0 ${
+                    activePhoto === idx ? 'border-emerald-600 scale-105' : 'border-transparent opacity-60 hover:opacity-100'
+                  }`}
+                >
+                  <img src={photo} alt="" className="w-full h-full object-cover" />
+                </button>
+              ))}
             </div>
           </div>
         </div>
 
-        {/* Thumbnail selector */}
-        <div className="absolute bottom-0 left-0 right-0 p-4 bg-black/10 backdrop-blur-md border-t border-white/10 justify-center gap-2">
-          {breed.gallery.map((photo, idx) => (
-            <button
-              key={idx}
-              onClick={() => setActivePhoto(idx)}
-              className={`w-12 h-12 rounded-xl overflow-hidden border-2 transition-all ${
-                activePhoto === idx ? 'border-white scale-110 shadow' : 'border-transparent opacity-60 hover:opacity-100'
-              }`}
-            >
-              <img src={photo} alt="" className="w-full h-full object-cover" />
-            </button>
-          ))}
-        </div>
-      </section>
-
-      {/* Content */}
-      <main className="max-w-7xl mx-auto px-4 py-12">
-        {/* Breadcrumbs */}
-        <nav className="mb-8 text-xs text-slate-500 flex items-center gap-1">
-          <span className="text-slate-300">Breeds</span>
-          <span>›</span>
-          <span className="text-slate-700 font-medium">{breed.name}</span>
-        </nav>
-
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* Left column: Primary info */}
           <div className="lg:col-span-8 space-y-8">
-            {/* Why Keep This Breed */}
-            <section className="bg-white rounded-3xl shadow-sm border border-slate-200 overflow-hidden">
-              <div className={`p-6 ${accentClasses.solid} text-white`}>
-                <div className="flex items-center gap-2 mb-3">
-                  <span className="text-lg">💡</span>
-                  <span className="font-bold text-white uppercase tracking-widest text-xs opacity-90">
-                    Why Choose {breed.name}?
-                  </span>
-                </div>
-                <p className="text-white/90 text-lg leading-relaxed font-medium">
-                  {breed.whyKeep}
-                </p>
-              </div>
-              <div className="p-6 bg-slate-50 border-t border-slate-100">
-                <div className="flex flex-wrap gap-4 items-center">
-                  <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">Growth Path</span>
-                  <span className="text-slate-700 text-sm font-medium">{breed.stages}</span>
-                </div>
-              </div>
-            </section>
-
             {/* Feeding Guide */}
             <section id="feeding" className="bg-white rounded-3xl shadow-sm border border-slate-200 overflow-hidden">
               <div className="p-6 bg-slate-900 text-white">
@@ -259,7 +238,7 @@ export default function BreedPage({ currentLang = 'EN' }) {
                         className="w-full h-full object-contain"
                         loading="lazy"
                         onError={(e) => {
-                          e.target.src = 'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=800&q=80';
+                          e.target.src = '/images/housing/battery-cage/bat1.jpg';
                         }}
                       />
                       <span className="absolute top-2 left-2 bg-slate-900/90 text-white text-xs font-bold px-2 py-1 rounded">
@@ -339,12 +318,12 @@ export default function BreedPage({ currentLang = 'EN' }) {
 
             {/* Order CTA */}
             <a
-              href={`https://wa.me/${CONFIG.whatsappNumber}?text=Hi Wanguku, I am interested in buying ${breed.name} chicks. Please share pricing and availability.`}
+              href={`mailto:hello@wanguku.co.ke?subject=Order ${breed.name} chicks&body=Hi Wanguku, I am interested in buying ${breed.name} chicks. Please share pricing and availability.`}
               target="_blank"
               rel="noopener noreferrer"
               className="block w-full bg-slate-900 text-white text-center font-bold py-4 rounded-2xl shadow-lg hover:bg-slate-800 transition-colors flex items-center justify-center gap-2"
             >
-              💬 Order Chicks on WhatsApp
+              ✉️ Order Chicks by Email
             </a>
           </div>
         </div>

@@ -17,7 +17,7 @@ export const TRANSLATIONS = {
     chickCost: "Cost per Chick (KES)",
     estCapital: "Estimated Startup Capital",
     expectedProfit: "Projected Net Profit",
-    chatWithUs: "Chat with Wanguku on WhatsApp",
+    chatWithUs: "Chat with Wanguku via Email",
     chatSubtitle: "Get instant answers on feeding, vaccines, and local suppliers.",
     
     // NEW KEYS FOR THE FULL SUITE
@@ -37,14 +37,14 @@ export const TRANSLATIONS = {
     communityTitle: "Live Questions from Kenyan Coops",
     backHome: "Back to Farm Hub",
     listenAudio: "Listen to Guide (Audio)",
-    orderWhatsApp: "Order Chicks on WhatsApp",
+    orderWhatsApp: "Order Chicks by Email",
     feedingTab: "Feeding Schedule",
     vaxTab: "Vaccination Table",
     housingTab: "Housing & Pro-Tip",
     eggsLog: "Eggs Collected",
     mortalityLog: "Mortality (Deaths)",
     feedLog: "Feed Bags Used",
-    exportReport: "Export Report to WhatsApp",
+    exportReport: "Export Report via Email",
     empireHeader: "Build Your Poultry Empire",
     empireText: "Choose the right breed for your goals. Each masterclass gives you the exact roadmap from chick to profit."
   },
@@ -65,7 +65,7 @@ export const TRANSLATIONS = {
     chickCost: "Gharama kwa Kifaranga (KES)",
     estCapital: "Mtaji wa Kuanzia Unaokadiriwa",
     expectedProfit: "Faida Inayotarajiwa",
-    chatWithUs: "Zungumza na Wanguku kwenye WhatsApp",
+    chatWithUs: "Zungumza na Wanguku kwenye Barua Pepe",
     chatSubtitle: "Pata majibu ya haraka kuhusu chakula, chanjo, na wauzaji wa kuaminika.",
 
     // NEW KEYS FOR THE FULL SUITE
@@ -85,14 +85,14 @@ export const TRANSLATIONS = {
     communityTitle: "Maswali ya Live kutoka kwa Wakulima",
     backHome: "Rudi Nyumbani",
     listenAudio: "Sikiliza Mwongozo (Audio)",
-    orderWhatsApp: "Agiza Vifaranga kwa WhatsApp",
+    orderWhatsApp: "Agiza Vifaranga kwa Barua Pepe",
     feedingTab: "Ratiba ya Chakula",
     vaxTab: "Jedwali la Chanjo",
     housingTab: "Mazingira na Siri ya Mafanikio",
     eggsLog: "Mayai Yaliyokusanywa",
     mortalityLog: "Vifo (Losses)",
     feedLog: "Mifuko ya Chakula",
-    exportReport: "Tuma Ripoti kwa WhatsApp",
+    exportReport: "Tuma Ripoti kwa Barua Pepe",
     empireHeader: "Jenga Biashara Yako ya Kuku",
     empireText: "Chagua aina sahihi ya kuku kwa malengo yako. Kila masterclass inakupa mwongozo halisi kutoka kifaranga hadi faida."
   },
@@ -113,7 +113,7 @@ export const TRANSLATIONS = {
     chickCost: "Bei ya Kifaranga Mmoja (KES)",
     estCapital: "Capital ya Kuanza",
     expectedProfit: "Profit Unayoweza Ku-make",
-    chatWithUs: "Bonga na Wanguku kwa WhatsApp",
+    chatWithUs: "Bonga na Wanguku kwa Barua Pepe",
     chatSubtitle: "Uliza swali yoyote kuhusu feeds, chanjo, na mahali pa kubuy supplies.",
 
     // NEW KEYS FOR THE FULL SUITE
@@ -133,14 +133,14 @@ export const TRANSLATIONS = {
     communityTitle: "Maswali ya Live toka kwa Machamp",
     backHome: "Rudi Base",
     listenAudio: "Sikiliza Story (Audio)",
-    orderWhatsApp: "Buy Vifaranga kwa WhatsApp",
+    orderWhatsApp: "Buy Vifaranga kwa Barua Pepe",
     feedingTab: "Ratiba ya Dish",
     vaxTab: "Calendar ya Chanjo",
     housingTab: "Keja na Pro-Tip",
     eggsLog: "Mayai Umeshika",
     mortalityLog: "Vifo (Losses)",
     feedLog: "Bags za Feed",
-    exportReport: "Tuma Ripoti WhatsApp",
+    exportReport: "Tuma Ripoti Barua Pepe",
     empireHeader: "Jenga Empire Yako ya Kuku",
     empireText: "Pata breed sahihi kwa goals zako. Kila class inakupa map ya kwanza hadi chapaa."
   }

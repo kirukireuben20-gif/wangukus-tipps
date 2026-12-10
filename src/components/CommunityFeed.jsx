@@ -89,7 +89,7 @@ export default function CommunityFeed({ currentLang = 'EN' }) {
             onSubmit={(e) => {
               e.preventDefault();
               if (newQuestion.trim()) {
-                alert('Question submitted! Wanguku will review and respond via WhatsApp.');
+                alert('Question submitted! Wanguku will review and respond via email.');
                 setNewQuestion('');
                 setShowForm(false);
               }
@@ -169,12 +169,12 @@ export default function CommunityFeed({ currentLang = 'EN' }) {
 
               <footer className="flex items-center justify-between pt-2 border-t border-slate-800">
                 <a
-                  href={`https://wa.me/254700000000?text=Jambo%20Wanguku,%20I%20have%20a%20similar%20issue:%20${encodeURIComponent(q.question)}`}
+                  href={`mailto:hello@wanguku.co.ke?subject=Follow-up question&body=Jambo Wanguku, I have a similar issue: ${encodeURIComponent(q.question)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-xs font-bold text-emerald-400 hover:text-emerald-300 flex items-center gap-1"
                 >
-                  <span>💬</span> Ask Follow-up
+                  <span>✉️</span> Ask Follow-up
                 </a>
                 <button className="text-xs font-bold text-slate-500 hover:text-white transition-colors flex items-center gap-1">
                   <span>🔗</span> Share
@@ -187,12 +187,12 @@ export default function CommunityFeed({ currentLang = 'EN' }) {
         {/* CTA */}
         <div className="mt-10 text-center">
           <a
-            href="https://wa.me/254700000000?text=Jambo%20Wanguku,%20I%20have%20a%20question%20about%20my%20flock:"
+            href="mailto:hello@wanguku.co.ke?subject=Flock Question&body=Jambo Wanguku, I have a question about my flock:"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-8 py-4 rounded-2xl shadow-lg transition-all text-sm"
           >
-            <span>💬</span> Ask Your Question on WhatsApp →
+            <span>✉️</span> Ask Your Question by Email →
           </a>
           <p className="text-slate-500 text-xs mt-3">Or join our farmer community for daily tips!</p>
         </div>

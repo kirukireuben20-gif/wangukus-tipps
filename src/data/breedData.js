@@ -19,7 +19,8 @@ export const BREED_DATA = {
     housing: [
       {
         title: 'Deep Litter System',
-        image: 'https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg?auto=format&fit=crop&w=800&q=80',
+        image: '/images/housing/deep-litter/deep1.jpg',
+        gallery: ['/images/housing/deep-litter/deep1.jpg', '/images/housing/deep-litter/deep2.jpg', '/images/housing/deep-litter/deep3.jpg', '/images/housing/deep-litter/deep4.jpg'],
         description: 'Birds live on a bed of dry wood shavings covering the floor. The simplest system for small to medium farms.',
         pros: ['Lower startup cost', 'Natural bird movement and behavior', 'Easier heat management during brooding', 'Good for small to medium farms'],
         cons: ['Requires regular shaving changes', 'Manure builds up quickly', 'Higher disease risk if litter stays wet'],
@@ -32,7 +33,8 @@ export const BREED_DATA = {
       },
       {
         title: 'Battery Cage System',
-        image: 'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=800&q=80',
+        image: '/images/housing/battery-cage/bat1.jpg',
+        gallery: ['/images/housing/battery-cage/bat1.jpg', '/images/housing/battery-cage/bat2.jpg', '/images/housing/battery-cage/bat3.jpg', '/images/housing/battery-cage/bat4.jpg'],
         description: 'Multi-tier stacked cages ideal for commercial farms with limited land and high bird counts.',
         pros: ['Maximum space efficiency', 'Easy bird inspection and feeding away from manure', 'Less feed wastage', 'Simpler disease monitoring'],
         cons: ['Higher initial investment', 'Restricted bird movement', 'Ventilation and cooling are critical', 'Not suitable for free-range or niche markets'],
@@ -99,7 +101,8 @@ export const BREED_DATA = {
     housing: [
       {
         title: 'Deep Litter System',
-        image: 'https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg?auto=format&fit=crop&w=800&q=80',
+        image: '/images/housing/deep-litter/deep1.jpg',
+        gallery: ['/images/housing/deep-litter/deep1.jpg', '/images/housing/deep-litter/deep2.jpg', '/images/housing/deep-litter/deep3.jpg', '/images/housing/deep-litter/deep4.jpg'],
         description: 'Birds live on dry wood shavings with perches and nesting boxes for egg laying.',
         pros: ['Lower startup cost', 'Natural scratching behavior', 'Easier manure composting', 'Good for small farms'],
         cons: ['More labor for cleaning', 'Higher disease risk if litter stays wet', 'Eggs can get dirty on the floor'],
@@ -112,7 +115,8 @@ export const BREED_DATA = {
       },
       {
         title: 'Battery Cage System',
-        image: 'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=800&q=80',
+        image: '/images/housing/battery-cage/bat1.jpg',
+        gallery: ['/images/housing/battery-cage/bat1.jpg', '/images/housing/battery-cage/bat2.jpg', '/images/housing/battery-cage/bat3.jpg', '/images/housing/battery-cage/bat4.jpg'],
         description: 'Stacked individual cages with sloped floors so eggs roll out clean.',
         pros: ['Clean eggs with no floor contact', 'Easy health monitoring', 'Less feed wastage', 'Maximum birds per square meter'],
         cons: ['High equipment cost', 'Bone weakness over time', 'No natural behavior', 'Requires climate control'],
@@ -182,7 +186,8 @@ export const BREED_DATA = {
     housing: [
       {
         title: 'Deep Litter System',
-        image: 'https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg?auto=format&fit=crop&w=800&q=80',
+        image: '/images/housing/deep-litter/deep1.jpg',
+        gallery: ['/images/housing/deep-litter/deep1.jpg', '/images/housing/deep-litter/deep2.jpg', '/images/housing/deep-litter/deep3.jpg', '/images/housing/deep-litter/deep4.jpg'],
         description: 'Well-ventilated coop with perches. Kenbro thrive on dry wood shavings with room to move.',
         pros: ['Good for small-scale farmers', 'Natural behavior', 'Easy manure management', 'Low setup cost'],
         cons: ['Needs regular cleaning', 'More space per bird than cages', 'Disease risk if litter stays wet'],
@@ -195,7 +200,8 @@ export const BREED_DATA = {
       },
       {
         title: 'Semi-Intensive System',
-        image: 'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=800&q=80',
+        image: '/images/housing/battery-cage/bat1.jpg',
+        gallery: ['/images/housing/battery-cage/bat1.jpg', '/images/housing/battery-cage/bat2.jpg', '/images/housing/battery-cage/bat3.jpg', '/images/housing/battery-cage/bat4.jpg'],
         description: 'Daytime ranging with night coop confinement. Best balance of cost and control.',
         pros: ['Foraging reduces feed costs', 'Better growth than free-range', 'Protected at night', 'Controlled breeding'],
         cons: ['More labor than pure free-range', 'Secure fencing needed', 'Night coop essential'],
@@ -263,7 +269,8 @@ export const BREED_DATA = {
     housing: [
       {
         title: 'Deep Litter System',
-        image: 'https://images.pexels.com/photos/1624496/pexels-photo-1624496.jpeg?auto=format&fit=crop&w=800&q=80',
+        image: '/images/housing/deep-litter/deep1.jpg',
+        gallery: ['/images/housing/deep-litter/deep1.jpg', '/images/housing/deep-litter/deep2.jpg', '/images/housing/deep-litter/deep3.jpg', '/images/housing/deep-litter/deep4.jpg'],
         description: 'Ideal for warm lowlands. Dry wood shavings with excellent ventilation.',
         pros: ['Heat tolerant performance', 'Natural movement', 'Lower cost', 'Good for Coast/Ukambani regions'],
         cons: ['Needs shaded outdoor run', 'Regular cleaning', 'Predator protection if free-ranging'],
@@ -276,7 +283,8 @@ export const BREED_DATA = {
       },
       {
         title: 'Semi-Intensive System',
-        image: 'https://images.pexels.com/photos/6293629/pexels-photo-6293629.jpeg?auto=format&fit=crop&w=800&q=80',
+        image: '/images/housing/battery-cage/bat1.jpg',
+        gallery: ['/images/housing/battery-cage/bat1.jpg', '/images/housing/battery-cage/bat2.jpg', '/images/housing/battery-cage/bat3.jpg', '/images/housing/battery-cage/bat4.jpg'],
         description: 'Confined at night, free-range during day with shaded shelter.',
         pros: ['Controlled feeding', 'Protection from predators', 'Better growth tracking', 'Foraging benefits'],
         cons: ['More labor than pure free-range', 'Secure fencing needed', 'Night coop essential'],

@@ -6,11 +6,12 @@ export const HOUSING_CATEGORIES = [
     description:
       'Multi-tier stacked cages ideal for commercial farms with limited land and high bird counts. Best for layers and broilers raised indoors.',
     bestFor: 'Commercial farms with 500+ birds',
-    image: '/images/housing/battery-cage/battery-cage-1.png',
+    image: '/images/housing/battery-cage/bat1.jpg',
     images: [
-      '/images/housing/battery-cage/battery-cage-1.png',
-      '/images/housing/battery-cage/battery-cage-2.png',
-      '/images/housing/battery-cage/battery-cage-3.webp',
+      '/images/housing/battery-cage/bat1.jpg',
+      '/images/housing/battery-cage/bat2.jpg',
+      '/images/housing/battery-cage/bat3.jpg',
+      '/images/housing/battery-cage/bat4.jpg',
     ],
     pros: [
       'Maximum space efficiency — most birds per square meter',
@@ -38,10 +39,12 @@ export const HOUSING_CATEGORIES = [
     description:
       'Birds live on a bed of dry wood shavings covering the floor. The simplest system for small to medium farms, with natural movement and scratching behavior.',
     bestFor: 'Small to medium backyard farms',
-    image: '/images/housing/deep-litter/deep-litter-1.png',
+    image: '/images/housing/deep-litter/deep1.jpg',
     images: [
-      '/images/housing/deep-litter/deep-litter-1.png',
-      '/images/housing/deep-litter/deep-litter-2.png',
+      '/images/housing/deep-litter/deep1.jpg',
+      '/images/housing/deep-litter/deep2.jpg',
+      '/images/housing/deep-litter/deep3.jpg',
+      '/images/housing/deep-litter/deep4.jpg',
     ],
     pros: [
       'Lower startup cost',
@@ -68,14 +71,11 @@ export const HOUSING_CATEGORIES = [
     description:
       'Purpose-built poultry house with controlled ventilation, lighting, and temperature. Includes separate zones for feeding, drinking, nesting, and egg collection.',
     bestFor: 'Semi-intensive to commercial farms',
-    image: '/images/housing/modern-house/modern-house-1.png',
+    image: '/images/housing/modern-house/mh-1.webp',
     images: [
-      '/images/housing/modern-house/modern-house-1.png',
-      '/images/housing/modern-house/modern-house-2.png',
-      '/images/housing/modern-house/modern-house-3.png',
-      '/images/housing/modern-house/modern-house-3.webp',
-      '/images/housing/modern-house/modern-house-3.webp',
-      '/images/housing/modern-house/modern-house-3.webp',
+      '/images/housing/modern-house/mh-1.webp',
+      '/images/housing/modern-house/mh-2.png',
+      '/images/housing/modern-house/mh-3.webp',
     ],
     pros: [
       'Climate controlled for consistent production',
@@ -103,14 +103,13 @@ export const HOUSING_CATEGORIES = [
     description:
       'Daytime outdoor ranging with night coop confinement. Birds forage for part of their feed and are protected at night. Ideal for Kienyeji, Kenbro, and Sasso breeds.',
     bestFor: 'Backyard and free-range farmers',
-    image: '/images/housing/free-range/free-range-1.png',
+    image: '/images/housing/free-range/fr-1.png',
     images: [
-      '/images/housing/free-range/free-range-1.png',
-      '/images/housing/free-range/free-range-2.png',
-      '/images/housing/free-range/free-range-2.webp',
-      '/images/housing/free-range/free-range-3.png',
-      '/images/housing/free-range/free-range-3.webp',
-      '/images/housing/free-range/free-range-3.webp',
+      '/images/housing/free-range/fr-1.png',
+      '/images/housing/free-range/fr-2.png',
+      '/images/housing/free-range/fr-3.png',
+      '/images/housing/free-range/fr-4.webp',
+      '/images/housing/free-range/fr-5.png',
     ],
     pros: [
       'Foraging reduces feed costs by up to 50%',

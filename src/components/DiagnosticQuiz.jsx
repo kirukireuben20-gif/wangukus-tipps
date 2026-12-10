@@ -317,12 +317,12 @@ export default function DiagnosticQuiz({ currentLang = 'EN' }) {
           {/* Emergency CTA */}
           {['red', 'amber'].includes(diagnosis.color) && (
             <a
-              href={`https://wa.me/254700000000?text=Jambo%20Wanguku,%20I%20suspect%20${encodeURIComponent(diagnosis.name)}%20in%20my%20flock.%20Emergency%20help%20needed!`}
+              href={`mailto:hello@wanguku.co.ke?subject=Emergency Consult - ${encodeURIComponent(diagnosis.name)}&body=Jambo Wanguku, I suspect ${encodeURIComponent(diagnosis.name)} in my flock. Emergency help needed!`}
               target="_blank"
               rel="noopener noreferrer"
               className="block bg-gradient-to-r from-red-600 to-red-700 text-white font-bold py-4 rounded-2xl text-center shadow-lg hover:shadow-red-500/30 transition-all"
             >
-              💬 Emergency WhatsApp Consult →
+              ✉️ Emergency Consult by Email →
             </a>
           )}
 
